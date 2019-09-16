@@ -7,5 +7,5 @@ Width: **Type = int** The width of the screen to be created.
 
 Height: **Type = int** The height of the screen to be created
 
-Backcolour:**Type = Tuple, 3 ints** The colour of the background to be drawn
+Backcolour:**Type = Tuple, 3 ints** pre-defined value = (70, 70, 70), grey. A set of three ints is needed, each between 0 and 255 and it corresponds the RGB of the background.
 
